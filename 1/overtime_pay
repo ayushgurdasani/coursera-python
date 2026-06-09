@@ -1,0 +1,11 @@
+hrs = input("Enter Hours:")
+h = float(hrs)
+rate = input("Enter Rate:")
+r = float(rate)
+#pay = float(r * h)
+pay1=float(r*40)
+if h <= 40:
+    print(pay1)
+else:
+    pay2=float((h-40)*(r*1.5))
+    print(pay1+pay2)
